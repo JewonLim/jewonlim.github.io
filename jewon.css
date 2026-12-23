@@ -69,3 +69,35 @@ nav svg{width:23px}.profile{flex-direction:column-reverse;text-align:center}
 aside{padding:0 13px}aside a{font-size:16px}}
 @media(max-width:360px){nav a,button{font-size:14px;padding:4px}}
 .profile{border-bottom:1px solid var(--line);padding-bottom:32px}
+/* Working Papers */
+.tag.review {
+    background-color: #374151;
+    color: #ffffff;
+}
+
+.tag.progress {
+    background-color: #6B7280;
+    color: #ffffff;
+}
+
+/* International Publications */
+.tag.intl-journal {
+    background-color: #1D4ED8;
+    color: #ffffff;
+}
+
+.tag.intl-conf {
+    background-color: #6D28D9;
+    color: #ffffff;
+}
+
+/* Domestic Publications */
+.tag.dom-journal {
+    background-color: #0F766E;
+    color: #ffffff;
+}
+
+.tag.dom-conf {
+    background-color: #92613C;
+    color: #ffffff;
+}
